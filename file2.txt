@@ -1,0 +1,4 @@
+ echo "This is the file 2 "
+echo " 
+This file contains file 2 details"
+ 
